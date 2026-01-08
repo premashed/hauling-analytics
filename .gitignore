@@ -1,0 +1,48 @@
+# Data files
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+*.egg-info/
+.eggs/
+
+# Node
+node_modules/
+dist/
+.npm
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Docker volumes
+postgres_data/
+
+# Temporary
+*.tmp
+*.temp
+*.bak
+
+# Build artifacts
+*.egg
+*.whl
